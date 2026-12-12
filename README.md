@@ -3,7 +3,7 @@
 *Fewer Words, Retained Meaning, and the Limits of Human Memory*
 
 **Author:** MindAttic.
-**Status:** First draft (V1, about 7,300 words, 20 sources) under revision to full scale (RTB-T305): six verified research passes are under way (memory and comprehension; cognitive load; summaries and elaboration; readability and fluency; automatic simplification and faithfulness; narrative reading), after which every chapter is rewritten.
+**Status:** Version 2: a full rewrite on six verified research passes (about 34,000 words in Chapters 1-7, 123 references, each with its verification level in Appendix A) (RTB-T305).
 
 ## Research question
 
@@ -13,15 +13,14 @@ When the same meaning can be carried in fewer words, does the shorter text serve
 
 | File | Contents |
 |---|---|
-| `00-front-matter.md` | Abstract; statement on authorship and method |
+| `00-front-matter.md` | Abstract; statement on sources and method; terms; chapter list |
 | `01-introduction.md` | Chapter 1: Introduction |
-| `02-memory.md` | Chapter 2: The Memory Constraints on Reading |
-| `03-evidence.md` | Chapter 3: Evidence That Fewer Words Can Carry Meaning Better |
-| `04-limits.md` | Chapter 4: Limits and Counter-Evidence |
-| `05-method.md` | Chapter 5: A Method for Meaning-Preserving Brevity at Scale |
-| `06-results.md` | Chapter 6: Case Study Results |
-| `07-discussion.md` | Chapter 7: Discussion and Proposed Experiment |
-| `08-conclusion.md` | Chapter 8: Conclusion |
+| `02-literature.md` | Chapter 2: Literature Review |
+| `03-model.md` | Chapter 3: A Formal Model of Brevity and Retained Meaning |
+| `04-method.md` | Chapter 4: Method: The Corpus and the Shortening Procedure |
+| `05-results.md` | Chapter 5: Corpus Analysis: Results |
+| `06-discussion.md` | Chapter 6: Discussion, Limitations and a Design for Testing Readers |
+| `07-conclusion.md` | Chapter 7: Conclusion and Open Questions |
 | `80-references.md` | References |
 | `90-appendix-verification-ledger.md` | Appendix A: Source Verification Ledger |
 
