@@ -1,0 +1,9 @@
+brevity
+verbosity
+working memory
+cognitive load
+coherence principle
+gist
+text simplification
+reading time
+language models

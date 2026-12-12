@@ -1,0 +1,18 @@
+{
+  // MindAttic.Export bundle definition for the manuscript.
+  // Run: scripts\export.ps1   (or: mindattic-export --config export.json)
+  "title": "Brevity over Verbosity",
+  "subtitle": "Fewer Words, Retained Meaning, and the Limits of Human Memory",
+  "author": "MindAttic",
+  "description": "A paper on why text that keeps its meaning in fewer words serves human comprehension and memory better than verbose text, where that claim stops holding, and a method for shortening at scale tested on 1.42 million words of narrative dialogue.",
+  "keywords": [ "brevity", "verbosity", "working memory", "cognitive load", "coherence principle", "gist", "text simplification", "reading time", "language models" ],
+  "sources": [ "chapters/*.md" ],
+  "outputDirectory": "exports/bundles",
+  "fileBaseName": "BREVITY-OVER-VERBOSITY",
+  "formats": [ "txt", "md", "docx", "pdf", "epub" ],
+  "profile": "letter",
+  "toc": true,
+  "docxPageNumbers": true,
+  "headingStyle": "em-dash",
+  "math": true
+}
